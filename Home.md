@@ -2,12 +2,13 @@ Greylisting is a process where emails you receive are initially rejected with a 
 Greylisters provide a white list where you can keep names of trusted sources, and black lists where you can keep the names of sources to always be denied.
 One typical benefit to greylisting is that unlike some other forms of spam protection, email messages are not list.  Either you will get your email, or the sender will be notified that the email was rejected (but almost all servers will retry at least once to get the email through).
 
-mgreylist is a server and client program originally created for exim around 2009.  It’s proper operation can no longer be guaranteed.  It still functions on it’s own, and the test client works.  It demonstrates a C program for Linux, using Unix sockets as well as a make file and man page file.
+mgreylist is a server and client program originally created for exim around 2009.  It’s proper operation can no longer be guaranteed.  It still functions on it’s own, and the test client works.  It demonstrates a C program for Linux, using Unix sockets as well as a make file and man page file.<br>
+
 Note that you need to install gcc and the glibc-static libraries to compile.
-Run _make_ to build the files.
-Run _make install_ to install the built files.
-Run _make uninstall_ to remove the built files.
-Run _make tar_ to create a tar file for distribution
+Run _make_ to build the files.<br>
+Run _make install_ to install the built files.<br>
+Run _make uninstall_ to remove the built files.<br>
+Run _make tar_ to create a tar file for distribution<br>
 
 Setting up exim to utilize mgreylistd requires changes to your exim.conf file.  The following is a bare minimum that should operate with the mgreylistd daemon, which should be placed in the
        acl_check_rcpt section:
