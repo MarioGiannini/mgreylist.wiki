@@ -6,13 +6,13 @@ One typical benefit to greylisting is that unlike some other forms of spam prote
 **Note: **mgreylist is a server and client program originally created for exim around 2009.  It’s proper operation can no longer be guaranteed.  It still functions on it’s own, and the test client works.  It demonstrates a C program for Linux, using Unix sockets as well as a make file and man page file.<br>
 
 Note that you need to install gcc and the glibc-static libraries to compile.
-Run _make_ to build the files.<br>
-Run _make install_ to install the built files.<br>
-Run _make uninstall_ to remove the built files.<br>
-Run _make tar_ to create a tar file for distribution<br>
+* Run _make_ to build the files.<br>
+* Run _make install_ to install the built files.<br>
+* Run _make uninstall_ to remove the built files.<br>
+* Run _make tar_ to create a tar file for distribution<br>
 
 Setting up exim to utilize mgreylistd requires changes to your exim.conf file.  The following is a bare minimum that should operate with the mgreylistd daemon, which should be placed in the acl_check_rcpt section:
-`       defer message = Please try again later.`
-         `condition = ${readsocket{/var/run/mgreylistd/socket}\`
-         `{--grey $sender_host_address \`
-         `$sender_address $local_part@$domain}{5s}}`
+`       defer message = Please try again later.`<br>
+         `condition = ${readsocket{/var/run/mgreylistd/socket}\`<br>
+         `{--grey $sender_host_address \`<br>
+         `$sender_address $local_part@$domain}{5s}}`<br>
