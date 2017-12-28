@@ -11,7 +11,8 @@ Note that you need to install gcc and the glibc-static libraries to compile.
 * Run _make uninstall_ to remove the built files.<br>
 * Run _make tar_ to create a tar file for distribution<br>
 
-Setting up exim to utilize mgreylistd requires changes to your exim.conf file.  The following is a bare minimum that should operate with the mgreylistd daemon, which should be placed in the acl_check_rcpt section:
+Setting up exim to utilize mgreylistd requires changes to your exim.conf file.  The following is a bare minimum that should operate with the mgreylistd daemon, which should be placed in the acl_check_rcpt section:<br>
+
 `       defer message = Please try again later.`<br>
          `condition = ${readsocket{/var/run/mgreylistd/socket}\`<br>
          `{--grey $sender_host_address \`<br>
