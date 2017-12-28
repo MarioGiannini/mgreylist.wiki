@@ -3,7 +3,7 @@ Greylisters provide a white list where you can keep names of trusted sources, an
 
 One typical benefit to greylisting is that unlike some other forms of spam protection, email messages are not list.  Either you will get your email, or the sender will be notified that the email was rejected (but almost all servers will retry at least once to get the email through).
 
-**Note: **mgreylist is a server and client program originally created for exim around 2009.  It’s proper operation can no longer be guaranteed.  It still functions on it’s own, and the test client works.  It demonstrates a C program for Linux, using Unix sockets as well as a make file and man page file.<br>
+**Note:** mgreylist is a server and client program originally created for exim around 2009.  It’s proper operation can no longer be guaranteed.  It still functions on it’s own, and the test client works.  It demonstrates a C program for Linux, using Unix sockets as well as a make file and man page file.<br>
 
 Note that you need to install gcc and the glibc-static libraries to compile.
 * Run _make_ to build the files.<br>
